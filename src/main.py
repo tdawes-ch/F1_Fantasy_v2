@@ -6,6 +6,9 @@ convert html data into csv ->
 put csv into database -> 
 perform calculations for f1 fantasy team.
 """
+import truststore
+truststore.inject_into_ssl() # This is a fix for working on a company laptop
+
 from database import init_db
 from config.config import RAW_DATA_DIR, PROCESSED_DATA_DIR, DB_PATH
 from pipelines import setup_checker, online_mode

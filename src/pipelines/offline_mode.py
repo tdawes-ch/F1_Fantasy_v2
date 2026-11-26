@@ -1,4 +1,5 @@
 from interface import prompts
+import sys
 
 # separate file for offline functions?
 
@@ -21,7 +22,7 @@ def run():
         case 1:
             print("gonna check existing data")
         case 2:
-            print("gonna quit")
+            sys.exit(0)
         case _:
             raise ValueError("Unknown choice from prompts.ask_options. Unsure on how this happened...")
     
